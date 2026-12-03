@@ -9,7 +9,7 @@ A clean, browser-based bandwidth calculator for Ravenna/AES67 audio streams. Bui
 
 ![RavennaCalc](/assets/ravcalc.png "RavennaCalc")
 
-**[ravennacalc.com](https://www.ravennacalc.com)** &nbsp;·&nbsp; [Source on GitHub](https://github.com/prattledev/ravennacalc.com)
+**[ravcalc.matt-thomas.work](https://ravcalc.matt-thomas.work)** &nbsp;·&nbsp; [Source on GitHub](https://github.com/prattledev/RAVENNA-Bandwidth-Calculator)
 
 ---
 

@@ -25,6 +25,6 @@ So I built something better.
 
 ![RavennaCalc screenshot](/assets/ravcalc.png "RavennaCalc")
 
-**[RavennaCalc](https://www.ravennacalc.com)** is a clean, browser‑based bandwidth calculator for Ravenna/AES67 streams. It's open‑source, takes seconds to use, and gives reliable estimates without the spreadsheet overhead.
+**[RavennaCalc](https://ravcalc.matt-thomas.work)** is a clean, browser‑based bandwidth calculator for Ravenna/AES67 streams. It's open‑source, takes seconds to use, and gives reliable estimates without the spreadsheet overhead.
 
 If you find it useful or have ideas to improve it, I'd love to hear your feedback.
