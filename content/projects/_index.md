@@ -3,11 +3,11 @@ title: Projects
 description: Open-source tools and resources for broadcast and AoIP engineers.
 ---
 
-## RavennaCalc
+## RAVENNA Bandwidth Calculator
 
 A clean, browser-based bandwidth calculator for Ravenna/AES67 audio streams. Built to replace a clunky spreadsheet used when planning temporary WAN services for major sports events - where fibre is expensive and over-provisioning costs money.
 
-![RavennaCalc](/assets/ravcalc.png "RavennaCalc")
+![RAVENNA Bandwidth Calculator](/assets/ravcalc.png "RAVENNA Bandwidth Calculator")
 
 **[ravcalc.matt-thomas.work](https://ravcalc.matt-thomas.work)** &nbsp;·&nbsp; [Source on GitHub](https://github.com/prattledev/RAVENNA-Bandwidth-Calculator)
 

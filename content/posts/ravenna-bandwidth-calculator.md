@@ -10,8 +10,8 @@ tags:
   - Audio Engineering
   - Ravenna
   - Tools
-title: "Ravenna Bandwidth Calculator"
-description: "Introducing RavennaCalc — an open-source, browser-based bandwidth calculator for Ravenna/AES67 audio streams, built for engineers planning live event WAN circuits."
+title: "RAVENNA Bandwidth Calculator"
+description: "Introducing the RAVENNA Bandwidth Calculator — an open-source, browser-based bandwidth calculator for Ravenna/AES67 audio streams, built for engineers planning live event WAN circuits."
 cover:
   image: ravenna_logo.png
   alt: "Ravenna AES67 & ST 2110"
@@ -23,8 +23,8 @@ Fibre connectivity is expensive, and over‑provisioning costs money. For years 
 
 So I built something better.
 
-![RavennaCalc screenshot](/assets/ravcalc.png "RavennaCalc")
+![RAVENNA Bandwidth Calculator screenshot](/assets/ravcalc.png "RAVENNA Bandwidth Calculator")
 
-**[RavennaCalc](https://ravcalc.matt-thomas.work)** is a clean, browser‑based bandwidth calculator for Ravenna/AES67 streams. It's open‑source, takes seconds to use, and gives reliable estimates without the spreadsheet overhead.
+**[RAVENNA Bandwidth Calculator](https://ravcalc.matt-thomas.work)** is a clean, browser‑based bandwidth calculator for Ravenna/AES67 streams. It's open‑source, takes seconds to use, and gives reliable estimates without the spreadsheet overhead.
 
 If you find it useful or have ideas to improve it, I'd love to hear your feedback.

@@ -32,7 +32,7 @@ There's also the latency argument. MADI is low and consistent. For comms and IFB
 
 ## Where AoIP genuinely wins
 
-I'm not making a case against AoIP - I wouldn't have built RavennaCalc if I didn't believe in it. The flexibility that Ravenna and AES67 offer is real and significant.
+I'm not making a case against AoIP - I wouldn't have built the RAVENNA Bandwidth Calculator if I didn't believe in it. The flexibility that Ravenna and AES67 offer is real and significant.
 
 The ability to route audio across a standard IP network, reconfigure signal paths in software, and share infrastructure with other data traffic is a genuine step forward. For large-scale events where you're moving hundreds of channels between venues, or for remote production workflows where audio needs to travel over WAN connections, AoIP opens up options that simply don't exist with MADI.
 
