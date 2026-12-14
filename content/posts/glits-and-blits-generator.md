@@ -1,5 +1,6 @@
 ---
 date: 2026-04-26T12:00:00Z
+lastmod: 2026-12-14T12:00:00Z
 draft: false
 categories:
   - Broadcast Technology
@@ -10,7 +11,7 @@ tags:
   - Tools
   - Test Tones
 title: "GLITS & BLITS Generator"
-description: "A browser-based tool for generating broadcast-standard GLITS and BLITS test tone sequences as 24-bit WAV files - without needing a DAW or dedicated hardware."
+description: "A browser-based tool for generating broadcast-standard GLITS and BLITS test tone sequences as 24-bit WAV files - without needing a DAW, dedicated hardware or even a server."
 cover:
   image: glitsandblits.png
   alt: "GLITS & BLITS Generator"
@@ -26,6 +27,19 @@ Both are well-defined standards. Generating them correctly - at the right level,
 
 So I built a tool to generate them directly in the browser.
 
-**[GLITS & BLITS Generator](https://github.com/prattledev/glits-and-blits-gen)** is a simple web application that produces compliant GLITS and BLITS sequences as 24-bit PCM WAV files at 48 kHz. Select the sequence type, set the number of repetitions, and download. All other parameters follow the EBU specifications and are not configurable - the point is to generate a correct, standard file, not to build a general-purpose tone generator.
+**[GLITS & BLITS Generator](https://tones.matt-thomas.work)** is a simple web application that produces compliant GLITS and BLITS sequences as 24-bit PCM WAV files at 48 kHz. Select the sequence type, choose an alignment level of -18 dBFS (EBU R68) or -20 dBFS (SMPTE RP155), set the number of repetitions, and download. Everything else follows the specifications and is not configurable - the point is to generate a correct, standard file, not to build a general-purpose tone generator.
 
-The source is on GitHub and the project is MIT licensed.
+Below the controls, a sequence diagram shows one cycle of the selected tone, channel by channel: when each one is on, when it is interrupted, and - for BLITS - where the ident, stereo and phase-check sections begin. Bar height follows level, so the BLITS phase-check section, which sits 6 dB below alignment, is drawn at half height. Hovering over any block shows its channel, frequency, level and timing. It is a quick way to explain what you are listening to, or to check what you should be seeing on the meters.
+
+## Update - December 2026
+
+The first version used a Python backend (FastAPI, NumPy and libsndfile) running in Docker behind nginx, exposed through a Cloudflare Tunnel. That was a lot of infrastructure for a job that is really just maths, so I rebuilt it to run entirely in the browser:
+
+- **No server.** The tones are generated and encoded as WAV files in JavaScript on your own machine. The site is now a handful of static files on GitHub Pages - no backend, no build step, no containers to keep running.
+- **Same output.** Before removing the Python version, I checked the new JavaScript output against it - the audio data is byte-for-byte identical.
+- **Correct headers.** Along the way I found that the original files were actually being written with a plain PCM header, not WAVE_FORMAT_EXTENSIBLE as I had claimed. The new version writes a proper extensible header with a channel mask, so BLITS files are recognised as 5.1 (L R C LFE Ls Rs) and GLITS as stereo, rather than as six or two anonymous channels.
+- **Alignment level choice.** -18 dBFS (EBU R68) remains the default, with -20 dBFS (SMPTE RP155) for facilities and regions that line up there. The BLITS phase-check section always stays 6 dB below the chosen level, and the level is included in the filename.
+- **Sequence diagram**, as described above.
+- **No third-party requests.** The font is self-hosted and there is no tracking, so nothing leaves your browser.
+
+The source is on [GitHub](https://github.com/prattledev/glits-and-blits-gen) and the project is MIT licensed.

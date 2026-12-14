@@ -25,11 +25,11 @@ A lightweight Node.js dashboard for monitoring a fleet of Comrex broadcast audio
 
 ## GLITS & BLITS Generator
 
-A web-based generator for broadcast-standard test tone sequences. Produces GLITS (the BBC/EBU stereo alignment cycle) and BLITS (the EBU 5.1 surround channel identification sequence) as 24-bit PCM WAV files at 48 kHz, with correct WAVE_FORMAT_EXTENSIBLE headers. Built for audio engineers who need compliant alignment tones without relying on a DAW or dedicated hardware. Python backend, vanilla HTML/CSS/JavaScript frontend, deployable via Docker.
+A browser-based generator for broadcast-standard test tone sequences. Produces GLITS (the BBC/EBU stereo alignment cycle) and BLITS (the EBU 5.1 surround channel identification sequence) as 24-bit PCM WAV files at 48 kHz, with WAVE_FORMAT_EXTENSIBLE headers and stereo/5.1 channel masks. Choose -18 dBFS (EBU R68) or -20 dBFS (SMPTE RP155) alignment level, and a per-channel sequence diagram shows exactly what each tone does. Built for audio engineers who need compliant alignment tones without relying on a DAW or dedicated hardware. Runs entirely client-side in vanilla JavaScript - no backend, hosted as a static site.
 
 ![GLITS & BLITS Generator](/assets/glitsandblits.png "GLITS & BLITS Generator")
 
-[Source on GitHub](https://github.com/prattledev/glits-and-blits-gen)
+**[tones.matt-thomas.work](https://tones.matt-thomas.work)** &nbsp;·&nbsp; [Source on GitHub](https://github.com/prattledev/glits-and-blits-gen)
 
 ---
 
